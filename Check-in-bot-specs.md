@@ -14,6 +14,7 @@ As user:
  - i can start working day with command `/checkin`;
  - i can stop working day with command `/checkout`;
  - i can check how many hours have I worked today with command `/today`;
+ - i can check how many hours have I worked any day with command `/day DD.MM.YY`;
  - i can check how many hours have I worked this week with command `/week`;
  - i can check how many hours have I worked this month with command `/month`;
  - i can pause my working day with command `/pause` and relaunch day with command `/renew`;
