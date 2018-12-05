@@ -16,7 +16,7 @@ As user:
  - i can check how many hours have I worked today with command `/today`;
  - i can check how many hours have I worked this week with command `/week`;
  - i can check how many hours have I worked this month with command `/month`;
- - i can pause my working day with command '/pause' and relaunch day with command `/renew`;
+ - i can pause my working day with command `/pause` and relaunch day with command `/renew`;
 
 ### Future features:
  - Any user can get team stats prepending `team` to info command e.g. `/team-week`;
